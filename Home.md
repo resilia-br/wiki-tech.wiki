@@ -6,7 +6,7 @@
 
 ## Qual conteúdo vou encontrar aqui?
 
-A Wiki Tech Resilia - Webdev é um espaço colaborativo para conhecer mais sobre os conteúdos e tópicos do curso de Webdev. O material disponibilizado aqui é construído com base em conteúdo encontrado na web(artigos, vídeos, sites e etc).
+A Wiki Tech Resilia - Webdev é um espaço colaborativo para conhecer mais sobre os conteúdos e tópicos do curso de Webdev. O material disponibilizado aqui é construído com base em conteúdo encontrado na web (artigos, vídeos, sites, jogos e etc).
 
 ## Como contribuir?
 
